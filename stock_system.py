@@ -143,6 +143,20 @@ PROVIDER_SKIP_TYPES = {
 # Holidays from finnhub
 MARKET_CLOSURES = [{'eventName': 'Christmas', 'atDate': '2027-12-24', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Thanksgiving Day', 'atDate': '2027-11-26', 'tradingHour': '09:30-13:00', 'postMarket': '13:00:17:00'}, {'eventName': 'Thanksgiving Day', 'atDate': '2027-11-25', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Labor Day', 'atDate': '2027-09-06', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Independence Day', 'atDate': '2027-07-05', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Juneteenth', 'atDate': '2027-06-18', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Memorial Day', 'atDate': '2027-05-31', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Good Friday', 'atDate': '2027-03-26', 'tradingHour': '', 'postMarket': ''}, {'eventName': "Washington's Birthday", 'atDate': '2027-02-15', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Birthday of Martin Luther King, Jr', 'atDate': '2027-01-18', 'tradingHour': '', 'postMarket': ''}, {'eventName': "New Year's Day", 'atDate': '2027-01-01', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Christmas', 'atDate': '2026-12-25', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Christmas', 'atDate': '2026-12-24', 'tradingHour': '09:30-13:00', 'postMarket': '13:00:17:00'}, {'eventName': 'Thanksgiving Day', 'atDate': '2026-11-27', 'tradingHour': '09:30-13:00', 'postMarket': '13:00:17:00'}, {'eventName': 'Thanksgiving Day', 'atDate': '2026-11-26', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Labor Day', 'atDate': '2026-09-07', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Independence Day', 'atDate': '2026-07-03', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Juneteenth', 'atDate': '2026-06-19', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Memorial Day', 'atDate': '2026-05-25', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Good Friday', 'atDate': '2026-04-03', 'tradingHour': '', 'postMarket': ''}, {'eventName': "Washington's Birthday", 'atDate': '2026-02-16', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Birthday of Martin Luther King, Jr', 'atDate': '2026-01-19', 'tradingHour': '', 'postMarket': ''}, {'eventName': "New Year's Day", 'atDate': '2026-01-01', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Christmas', 'atDate': '2025-12-25', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Christmas', 'atDate': '2025-12-24', 'tradingHour': '09:30-13:00', 'postMarket': '13:00:17:00'}, {'eventName': 'Thanksgiving Day', 'atDate': '2025-11-28', 'tradingHour': '09:30-13:00', 'postMarket': '13:00:17:00'}, {'eventName': 'Thanksgiving Day', 'atDate': '2025-11-27', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Labor Day', 'atDate': '2025-09-01', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Independence Day', 'atDate': '2025-07-04', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Independence Day', 'atDate': '2025-07-03', 'tradingHour': '09:30-13:00', 'postMarket': ''}, {'eventName': 'Juneteenth', 'atDate': '2025-06-19', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Memorial Day', 'atDate': '2025-05-26', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Good Friday', 'atDate': '2025-04-18', 'tradingHour': '', 'postMarket': ''}, {'eventName': "Washington's Birthday", 'atDate': '2025-02-17', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Birthday of Martin Luther King, Jr', 'atDate': '2025-01-20', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'National Mourning Day', 'atDate': '2025-01-09', 'tradingHour': '', 'postMarket': ''}, {'eventName': "New Year's Day", 'atDate': '2025-01-01', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Christmas', 'atDate': '2024-12-25', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Christmas', 'atDate': '2024-12-24', 'tradingHour': '09:30-13:00', 'postMarket': ''}, {'eventName': 'Thanksgiving Day', 'atDate': '2024-11-29', 'tradingHour': '09:30-13:00', 'postMarket': ''}, {'eventName': 'Thanksgiving Day', 'atDate': '2024-11-28', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Labor Day', 'atDate': '2024-09-02', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Independence Day', 'atDate': '2024-07-04', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Independence Day', 'atDate': '2024-07-03', 'tradingHour': '09:30-13:00', 'postMarket': ''}, {'eventName': 'Juneteenth', 'atDate': '2024-06-19', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Memorial Day', 'atDate': '2024-05-27', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Good Friday', 'atDate': '2024-03-29', 'tradingHour': '', 'postMarket': ''}, {'eventName': "Washington's Birthday", 'atDate': '2024-02-19', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Birthday of Martin Luther King, Jr', 'atDate': '2024-01-15', 'tradingHour': '', 'postMarket': ''}, {'eventName': "New Year's Day", 'atDate': '2024-01-01', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Christmas Day', 'atDate': '2023-12-25', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Thanksgiving Day', 'atDate': '2023-11-24', 'tradingHour': '09:30-13:00', 'postMarket': ''}, {'eventName': 'Thanksgiving Day', 'atDate': '2023-11-23', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Labor Day', 'atDate': '2023-09-04', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Independence Day', 'atDate': '2023-07-04', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Independence Day', 'atDate': '2023-07-03', 'tradingHour': '09:30-13:00', 'postMarket': ''}, {'eventName': 'Juneteenth', 'atDate': '2023-06-19', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Memorial Day', 'atDate': '2023-05-29', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Good Friday', 'atDate': '2023-04-07', 'tradingHour': '', 'postMarket': ''}, {'eventName': "Washington's Birthday", 'atDate': '2023-02-20', 'tradingHour': '', 'postMarket': ''}, {'eventName': 'Birthday of Martin Luther King, Jr', 'atDate': '2023-01-16', 'tradingHour': '', 'postMarket': ''}, {'eventName': "New Year's Day", 'atDate': '2023-01-02', 'tradingHour': '', 'postMarket': ''}]
 
+# NYSE holidays before the Finnhub list above begins: the 2021 - Jan 2022 closures already
+# in the database. Same fields as MARKET_CLOSURES, and seeded/looked up together with it.
+MARKET_CLOSURES_PRE_2023 = [
+    {'eventName': "New Year's Day", 'atDate': '2021-01-01', 'tradingHour': '', 'postMarket': ''},
+    {'eventName': 'Birthday of Martin Luther King, Jr', 'atDate': '2021-01-18', 'tradingHour': '', 'postMarket': ''},
+    {'eventName': "Washington's Birthday", 'atDate': '2021-02-15', 'tradingHour': '', 'postMarket': ''},
+    {'eventName': 'Good Friday', 'atDate': '2021-04-02', 'tradingHour': '', 'postMarket': ''},
+    {'eventName': 'Memorial Day', 'atDate': '2021-05-31', 'tradingHour': '', 'postMarket': ''},
+    {'eventName': 'Independence Day', 'atDate': '2021-07-05', 'tradingHour': '', 'postMarket': ''},  # July 4 was a Sunday
+    {'eventName': 'Labor Day', 'atDate': '2021-09-06', 'tradingHour': '', 'postMarket': ''},
+    {'eventName': 'Thanksgiving Day', 'atDate': '2021-11-25', 'tradingHour': '', 'postMarket': ''},
+    {'eventName': 'Christmas', 'atDate': '2021-12-24', 'tradingHour': '', 'postMarket': ''},  # Dec 25 was a Saturday
+    {'eventName': 'Birthday of Martin Luther King, Jr', 'atDate': '2022-01-17', 'tradingHour': '', 'postMarket': ''},
+]
 
 # Default configuration values
 DEFAULT_CONFIG = {
@@ -810,13 +824,31 @@ def get_market_closures():
 
     return result
 
+def _closure_reason(entry):
+    """Reason text for one MARKET_CLOSURES-style entry; early closes say so."""
+    reason = entry.get('eventName', '')
+    hours = entry.get('tradingHour', '')
+    if hours:
+        reason = f"{reason} (early close {hours})" if reason else f"Early close {hours}"
+    return reason or None
+
+def builtin_closure_reason(date_str):
+    """Reason for a date from the built-in holiday lists, or None if it is not listed."""
+    for entry in MARKET_CLOSURES + MARKET_CLOSURES_PRE_2023:
+        if entry.get('atDate', '').strip() == date_str:
+            return _closure_reason(entry)
+    return None
+
 def mark_market_closure(date, reason=None):
-    """Mark a date as market closure"""
+    """Mark a date as market closure. Re-marking a date never blanks a reason it already
+    has: a missing/empty `reason` keeps the stored one, a given one replaces it."""
     conn = get_db_connection()
     cursor = conn.cursor()
     cursor.execute('''
-        INSERT OR REPLACE INTO market_closures (date, confirmed_count, reason, created_at)
+        INSERT INTO market_closures (date, confirmed_count, reason, created_at)
         VALUES (?, 1, ?, CURRENT_TIMESTAMP)
+        ON CONFLICT(date) DO UPDATE SET
+            reason = COALESCE(NULLIF(excluded.reason, ''), market_closures.reason)
     ''', (date, reason))
     conn.commit()
     conn.close()
@@ -824,29 +856,31 @@ def mark_market_closure(date, reason=None):
 
 def detect_market_closures(symbol, failed_dates):
     """
-    Detect market closures based on failed fetch attempts
-    Mark as closure if:
-    - Symbol is a reference symbol (QQQ or CSCO) and fetch failed
+    Detect market closures from dates a reference symbol has no quote for.
+    Mark a weekday as a closure only if:
+    - the symbol is a reference symbol (QQQ or CSCO), and
+    - a LATER day has a stored quote for it.
+    A gap at or after the newest stored quote just means that day's candle is not
+    published yet (yfinance returns an empty NaN bar for the current day after hours,
+    which save_quotes skips), not that the market was shut. It is retried by the next
+    update, and a real closure is caught once a later trading day has data.
     """
-    if not failed_dates:
+    if not failed_dates or symbol not in REFERENCE_SYMBOLS:
         return
-    
-    conn = get_db_connection()
-    cursor = conn.cursor()
-    
-    is_reference = symbol in REFERENCE_SYMBOLS
-    
+
+    last_date = get_last_date_for_symbol(symbol)
+    if last_date is None:
+        return
+    last_str = last_date.strftime('%Y-%m-%d')
+
     for date_str in failed_dates:
         # Skip weekends
-        date_obj = datetime.strptime(date_str, '%Y-%m-%d')
-        if date_obj.weekday() >= 5:
+        if datetime.strptime(date_str, '%Y-%m-%d').weekday() >= 5:
             continue
-        
-        if is_reference:
-            # Reference symbol failed - mark immediately
-            mark_market_closure(date_str)
-
-    conn.close()
+        # Not older than the newest stored quote: pending data, not a closure
+        if date_str >= last_str:
+            continue
+        mark_market_closure(date_str, builtin_closure_reason(date_str))
 
 # ============================================================================
 # DATA FETCHING
@@ -1509,8 +1543,8 @@ def get_missing_dates(symbol, start_date, end_date):
     existing = {row['quote_date'] for row in cursor.fetchall()}
     conn.close()
     
-    # Get known market closures
-    closures = get_market_closures()
+    # Get known market closures (get_market_closures returns dicts; compare by date)
+    closures = {c['date'] for c in get_market_closures()}
     
     # Generate expected dates
     expected = set()
@@ -2619,15 +2653,11 @@ def import_closures_from_file(filename):
 def import_closures_from_builtin():
     """Seed market_closures table from the MARKET_CLOSURES constant in this file."""
     imported = 0
-    for entry in MARKET_CLOSURES:
+    for entry in MARKET_CLOSURES + MARKET_CLOSURES_PRE_2023:
         date_str = entry.get('atDate', '').strip()
         if not date_str:
             continue
-        reason = entry.get('eventName', '')
-        hours = entry.get('tradingHour', '')
-        if hours:
-            reason = f"{reason} (early close {hours})" if reason else f"Early close {hours}"
-        mark_market_closure(date_str, reason or None)
+        mark_market_closure(date_str, _closure_reason(entry))
         imported += 1
     print(f"Import complete: {imported} closures seeded from built-in MARKET_CLOSURES.")
 
