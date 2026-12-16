@@ -75,6 +75,27 @@ class ClosureTests(unittest.TestCase):
         ss.detect_market_closures('QQQ', ['2026-11-07'])
         self.assertEqual(self._closed(), [])
 
+    # --- get_missing_dates -----------------------------------------------------------
+
+    def test_missing_dates_skips_known_closures(self):
+        """get_market_closures returns dicts; the old `date in list_of_dicts` never matched."""
+        self._store('QQQ', '2026-11-02', '2026-11-05')
+        self.assertEqual(ss.get_missing_dates('QQQ', d('2026-11-02'), d('2026-11-05')),
+                         ['2026-11-03', '2026-11-04'])
+        ss.mark_market_closure('2026-11-04', 'Test holiday')
+        self.assertEqual(ss.get_missing_dates('QQQ', d('2026-11-02'), d('2026-11-05')), ['2026-11-03'])
+
+    def test_known_closure_is_not_remarked_by_an_update(self):
+        self._store('QQQ', '2026-11-02', '2026-11-03')
+        ss.mark_market_closure('2026-11-04', 'Test holiday')
+        good_bar = [{'symbol': 'QQQ', 'quote_date': '2026-11-05', 'open': 1.0, 'high': 1.0,
+                     'low': 1.0, 'close': 1.0, 'volume': 1000, 'data_source': 'yfinance'}]
+        with mock.patch.object(ss, '_fetch_end_date', return_value=d('2026-11-05')), \
+                mock.patch.object(ss, 'fetch_data_multi_source', return_value=good_bar), \
+                mock.patch.object(ss, 'mark_market_closure') as mark:
+            ss.smart_update_symbol('QQQ')
+        mark.assert_not_called()
+
     # --- closure reasons -------------------------------------------------------------
 
     def _reason(self, date):

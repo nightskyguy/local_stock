@@ -1543,8 +1543,8 @@ def get_missing_dates(symbol, start_date, end_date):
     existing = {row['quote_date'] for row in cursor.fetchall()}
     conn.close()
     
-    # Get known market closures
-    closures = get_market_closures()
+    # Get known market closures (get_market_closures returns dicts; compare by date)
+    closures = {c['date'] for c in get_market_closures()}
     
     # Generate expected dates
     expected = set()
